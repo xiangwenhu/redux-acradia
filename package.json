@@ -1,0 +1,26 @@
+{
+    "name": "redux-acradia",
+    "version": "0.0.13",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "typing": "./dist/index.d.ts",
+    "scripts": {
+        "bp": "npm run build && npm pack",
+        "build": "tsc"
+    },
+    "description": "Zustand-style Redux state management",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {},
+    "peerDependencies": {
+        "react-redux": "^9.2.0",
+        "redux": "^5.0.1",
+        "redux-thunk": "^3.1.0",
+        "react": "^19.1.1"
+    },
+    "devDependencies": {
+        "@types/react": "^19.1.12",
+        "typescript": "^5.9.2"
+    }
+}
